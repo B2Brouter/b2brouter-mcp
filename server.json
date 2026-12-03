@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.B2Brouter/b2brouter-mcp",
+  "title": "B2Brouter",
+  "description": "Read-only access to your B2Brouter e-invoices, tax reports (Verifactu, KSeF, SDI...) and directory.",
+  "version": "0.1.0",
+  "websiteUrl": "https://www.b2brouter.net/global/claude-mcp/",
+  "repository": {
+    "url": "https://github.com/B2Brouter/b2brouter-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.b2brouter.net/mcp"
+    }
+  ]
+}
